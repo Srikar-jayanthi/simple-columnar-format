@@ -1,0 +1,8 @@
+# No external dependencies are required.
+# This project uses Python 3 Standard Libraries:
+# - struct
+# - json
+# - zlib
+# - csv
+# - io
+# - argparse
